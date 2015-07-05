@@ -1,9 +1,8 @@
-= Execute Tasks asynchonous
+# Execute Tasks asynchonous
 Sometimes, you have to execute a task asynchonous, for example if a operation, which needs many times, blocks the application.
 
 If you have task, for example write a big file, you can do this asynchronous.
 
-(({
 DefaultBackendEngine defaultBackendEngine = new DefaultBackendEngine();
 defaultBackendEngine.getTaskManager().executeAsyncTask(new AsyncTask() {
    @Override
@@ -16,6 +15,5 @@ defaultBackendEngine.getTaskManager().executeAsyncTask(new AsyncTask() {
      //this method will be called after executation
    }
 });
-}))
 
 
