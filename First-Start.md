@@ -8,4 +8,6 @@ JBackendEngine also give you a module system, you can put some pieces of your co
 We are creating a maven repositority for you.
 
 ## Without Maven
-If you dont use maven, you have to download the JBackendEngine.jar from here.
+If you dont use maven, you have to download the JBackendEngine.jar from [here](https://github.com/JuKu/JBackendEngine/tree/master/releases) .
+The best thing is to download the JBackendEngineBundle_Version_<Version>.jar file.
+You have to unzip these file and include the JBackendEngine.jar to your project.
